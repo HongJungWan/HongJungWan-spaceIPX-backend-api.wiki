@@ -23,6 +23,7 @@
 # PR Rules
 * PR 메시지는 다음을 따른다.
   * 제목 : `[#이슈번호] 제목`
+  * Issue가 Jira Ticket으로 발행되지 않았을 경우에는 `Git commit message convention` 약어를 명칭한다.
   * 내용 : 왜, 무엇이 바뀌었는지 이해하기 쉽게 적는다.
 
 
